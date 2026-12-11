@@ -1,4 +1,6 @@
-﻿namespace Products.Models
+// PR change by Oleh
+
+namespace Products.Models
 {
     public class Product
     {
